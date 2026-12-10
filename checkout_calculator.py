@@ -69,9 +69,9 @@ print(f"Ready for next customer: {ready_for_next_customer}")
 class Restaurant:
     def __init__(self, name):
         self.name = name
-        self.menu_items = {}        # {item_name: price}
-        self.book_table = {}        # {table_number: customer_name}
-        self.customer_orders = {}   # {customer_name: [item_name, ...]}
+        self.menu_items = {}        
+        self.book_table = {}       
+        self.customer_orders = {}   
 
     def add_item_to_menu(self, item, price):
         self.menu_items[item] = price
@@ -108,7 +108,6 @@ class Restaurant:
 
 class Inventory:
     def __init__(self):
-        # {item_id: {"item_name": str, "stock_count": int, "price": float}}
         self.items = {}
 
     def add_item(self, item_id, item_name, stock_count, price):
@@ -141,7 +140,7 @@ class Student:
     def __init__(self, student_id, name):
         self.student_id = student_id
         self.name = name
-        self._grades = {}  # {course_code: score}
+        self._grades = {} 
 
     def add_grade(self, course_code, score):
         if isinstance(score, bool) or not isinstance(score, (int, float)):
@@ -167,7 +166,7 @@ class Course:
     def __init__(self, course_code, title):
         self.course_code = course_code
         self.title = title
-        self.enrolled_students = []  # list of Student objects
+        self.enrolled_students = [] 
 
     def enroll(self, student):
         if student in self.enrolled_students:
